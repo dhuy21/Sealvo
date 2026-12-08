@@ -3,7 +3,7 @@
 # which does not know MySQL 8 features (utf8mb4_0900_* collations, GTIDs).
 
 # Both stages pinned to the same digest (Dependabot updates them)
-FROM node:22-bookworm-slim@sha256:4b150b48b4116e2a22f2c39cc27025fbf4f153e2078fd3b14d159fdb5c7279da AS deps
+FROM node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb AS deps
 WORKDIR /app
 COPY package-lock.json apps/api/package.json ./
 # The scripts only need @aws-sdk/client-s3: install it alone (version range taken from the
@@ -12,7 +12,7 @@ COPY package-lock.json apps/api/package.json ./
 RUN node -e "const d = require('./package.json').dependencies; require('fs').writeFileSync('package.json', JSON.stringify({ private: true, dependencies: { '@aws-sdk/client-s3': d['@aws-sdk/client-s3'] } }))" \
  && npm install --omit=dev --ignore-scripts --no-audit --no-fund
 
-FROM node:22-bookworm-slim@sha256:4b150b48b4116e2a22f2c39cc27025fbf4f153e2078fd3b14d159fdb5c7279da
+FROM node:22-bookworm-slim@sha256:be979e5523c76fa4d5ca4ebd3099078f220aa47ec39c48ad5b5df9314debd6eb
 # Oracle rotates the repository signing key (the 2023 one has expired): take the current
 # RPM-GPG-KEY-mysql-<year> from https://repo.mysql.com/ when apt reports EXPKEYSIG, and its
 # fingerprint from the MySQL manual ("Signature Checking Using GnuPG"). A key served by a
