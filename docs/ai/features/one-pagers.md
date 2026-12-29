@@ -18,11 +18,13 @@ Detailed specs are written wave by wave in `features/Inn-name.md`. Rules that ho
 
 ### I07. Better examples
 
+- **Detailed spec:** [I07-better-examples.md](I07-better-examples.md). "At a fitting level" was
+  dropped on 2026-12-29: Sealvo stores no learner level.
 - **Problem:** today's generated examples are not checked: one can miss the `**…**` blank that Phrase
-  Completion needs, be too hard for the learner, and a learner in France may not understand it.
-- **Story:** as a learner, each word I add gets an example sentence in the word's language, at a
-  fitting level, with the target word marked and a translation in my explanation language; I can
-  accept, edit, regenerate or reject it.
+  Completion needs, and a learner in France may not understand it.
+- **Story:** as a learner, each word I add gets an example sentence in the word's language, with the
+  target word marked and a translation in my explanation language; I can accept, edit, regenerate or
+  reject it.
 - **Scope:** the existing triggers (add, import, edit); output checks (blank present, right language,
   length); a translation stored and shown on the flashcard; suggestions to accept per word or for a
   whole package; a regenerate action.
@@ -37,6 +39,7 @@ Detailed specs are written wave by wave in `features/Inn-name.md`. Rules that ho
 
 ### I03. Autofill a word
 
+- **Detailed spec:** [I03-autofill-word.md](I03-autofill-word.md).
 - **Problem:** a word has up to 11 fields typed by hand.
 - **Story:** in the add-words form I type a word and pick its language, press "Remplir avec l'IA", and
   the fields fill in; I edit and save.

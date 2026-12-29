@@ -13,6 +13,7 @@ to change its meaning: a new ADR supersedes it, and both statuses are updated.
 | [0006](0006-eval-languages-first.md) | Languages the evals cover first | Accepted | 2026-12-29 |
 | [0007](0007-ai-content-is-a-suggestion-until-accepted.md) | AI content is a suggestion until the user accepts it | Accepted | 2026-12-29 |
 | [0008](0008-explanation-language-is-a-user-setting.md) | The explanation language is a user setting | Accepted | 2026-12-29 |
+| [0009](0009-ai-markers-per-field.md) | AI markers per field, suggestions only where they are reviewed | Accepted | 2026-12-29 |
 
 ## Template
 
