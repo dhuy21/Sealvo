@@ -8,6 +8,11 @@ to change its meaning: a new ADR supersedes it, and both statuses are updated.
 | [0001](0001-planning-process.md) | Planning process and documentation | Accepted | 2026-12-29 |
 | [0002](0002-ai-features-may-change-existing-features.md) | AI features may change existing features | Accepted | 2026-12-29 |
 | [0003](0003-first-feature-selection.md) | First feature selection | Accepted | 2026-12-29 |
+| [0004](0004-plan-wave-by-wave.md) | Plan wave by wave | Accepted | 2026-12-29 |
+| [0005](0005-ai-transparency.md) | AI transparency is a requirement | Accepted | 2026-12-29 |
+| [0006](0006-eval-languages-first.md) | Languages the evals cover first | Accepted | 2026-12-29 |
+| [0007](0007-ai-content-is-a-suggestion-until-accepted.md) | AI content is a suggestion until the user accepts it | Accepted | 2026-12-29 |
+| [0008](0008-explanation-language-is-a-user-setting.md) | The explanation language is a user setting | Accepted | 2026-12-29 |
 
 ## Template
 

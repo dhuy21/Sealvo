@@ -6,8 +6,11 @@ first.
 
 ## Current step
 
-**B4: feature specs**. B0 to B3 are done; the selected features and their waves are in
-[ADR 0003](decisions/0003-first-feature-selection.md).
+**B4, wave 1: detailed specs of I07 and I03.** One-pagers approved
+([features/one-pagers.md](features/one-pagers.md)).
+B0 to B3 are done; the selected features and their waves are in
+[ADR 0003](decisions/0003-first-feature-selection.md). From B4 on, planning goes one wave at a time
+([ADR 0004](decisions/0004-plan-wave-by-wave.md)).
 
 ## Process
 
@@ -30,7 +33,7 @@ roadmap. Each step is reviewed and approved before the next one starts.
 | --- | --- |
 | [context.md](context.md) | Product, learners, constraints, what AI the code has today, goals |
 | `brainstorm/` | One file per session, `YYYY-MM-DD-topic.md`: ideas, scores, open points |
-| `features/` | One spec per picked feature, `Fnn-name.md` |
+| `features/` | [one-pagers.md](features/one-pagers.md) for every selected feature, then one detailed spec per feature, `Inn-name.md`, wave by wave |
 | [decisions/](decisions/README.md) | Architecture decision records (ADR), one per decision, with an index |
 | [open-questions.md](open-questions.md) | Questions not answered yet, and who must answer them |
 | `roadmap.md` | Build order with checkboxes (created at B6) |
