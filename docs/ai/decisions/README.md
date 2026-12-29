@@ -18,6 +18,8 @@ to change its meaning: a new ADR supersedes it, and both statuses are updated.
 | [0011](0011-models-chosen-by-eval.md) | Models are chosen per task by eval | Accepted | 2026-12-29 |
 | [0012](0012-structured-output-with-zod.md) | Structured output with zod, then domain checks | Accepted | 2026-12-29 |
 | [0013](0013-prompts-versioned-in-the-repository.md) | Prompts are versioned files in the repository | Accepted | 2026-12-29 |
+| [0014](0014-storage-of-origins-and-suggestions.md) | Storage of field origins and AI suggestions | Accepted | 2026-12-29 |
+| [0015](0015-where-wave-1-ai-runs.md) | Where wave 1 AI runs | Accepted | 2026-12-29 |
 
 ## Template
 
