@@ -1,6 +1,6 @@
 # Context and goals
 
-Step B1. Sections marked **to confirm** are proposed and wait for the owner's approval.
+Step B1, approved on 2026-12-29.
 
 ## Product
 
@@ -24,8 +24,9 @@ Sealvo is a vocabulary-learning web app ([README](../../README.md),
 
 - One developer.
 - Model and API cost is not a constraint.
-- Only the AI area changes. The rest of the app (spaced repetition, levels, games, auth, pipeline) is
-  considered done and stays as it is.
+- Only the AI area is being developed. The rest of the app (spaced repetition, levels, games, auth,
+  pipeline) is considered done; an AI feature may change it where the feature needs it
+  ([ADR 0002](decisions/0002-ai-features-may-change-existing-features.md)).
 - Learners are in the EU: GDPR applies, and the EU AI Act applies to AI features offered to them.
 
 ## AI in the code today
@@ -45,11 +46,22 @@ The import pipeline already gives background jobs with progress: MySQL outbox �
 failed queues) → worker → job tracker in Redis → SSE to the browser → activity journal. Redis also
 holds rate limits and caches.
 
-## Goals (to confirm)
+## Goals
 
-To be filled in B1:
+Answers of 2026-12-29.
 
-- Why add AI to Sealvo: the learner problems it should solve.
-- Who benefits first.
-- What success looks like, and how we would notice it.
-- What the AI must never do.
+- **Why:** both learner value and AI engineering skill. Every feature must be useful to a learner and
+  built well enough to present to employers.
+- **Who first:** the owner, as a learner using Sealvo every day.
+- **Technology coverage:** the chosen set of features must, together, exercise generative AI (text,
+  image, audio), a full RAG pipeline, AI agents, multi-agent, an MCP server, GraphRAG or a knowledge
+  graph, guardrails, a recommender, a self-hosted open-weight model and the A2A protocol. Features
+  still start from learner problems; coverage is a selection criterion in B3.
+- **Success:**
+  - the owner uses the AI features daily and finds learning faster or less tedious;
+  - results are measurable with numbers (for example time to build a package, eval scores of AI
+    content, recall rates);
+  - the project is presentable as a portfolio: in production, documented, explainable in an interview.
+- **The AI never:**
+  - saves content the user has not reviewed (words, meanings, examples, packages);
+  - changes or deletes the user's data without asking first.

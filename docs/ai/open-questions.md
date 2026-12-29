@@ -5,6 +5,12 @@ ADR when it is a decision).
 
 | # | Question | Step | Who answers |
 | --- | --- | --- | --- |
-| Q1 | Why add AI to Sealvo: which learner problems should it solve? | B1 | owner |
-| Q2 | What does success look like, and how would we notice it? | B1 | owner |
-| Q3 | What must the AI never do (content, data, actions)? | B1 | owner |
+| Q5 | The EU AI Act transparency duties (Art. 50: tell users they talk to an AI, mark generated content) likely apply to chat and generated content. Treat them as a requirement? To verify against the official text in B5. | B4 | owner, then check |
+
+Answered:
+
+- Q1–Q3 (why AI, success, what the AI never does): see [context.md](context.md#goals), 2026-12-29.
+- Q4 (may AI features change games or learning data): yes, when the feature needs it, see
+  [ADR 0002](decisions/0002-ai-features-may-change-existing-features.md), 2026-12-29.
+- Q6 ("Gan AI"): generative AI in general, not GANs, 2026-12-29. The full list of techniques to cover
+  is in [context.md](context.md#goals).
