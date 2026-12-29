@@ -45,9 +45,13 @@ apps/api/backups/
 /src/
 /MIGRATION_AUDIT.md
 /docs/legacy/
+/research_notes/
+/reports/
 
 # Living guides are published. Legacy notes and agent files stay local.
 /docs/*
 !/docs/local-dev.md
 !/docs/railway-setup.md
+!/docs/ai/
 AGENTS.md
+/CLAUDE.md
