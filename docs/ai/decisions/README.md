@@ -7,6 +7,7 @@ to change its meaning: a new ADR supersedes it, and both statuses are updated.
 | --- | --- | --- | --- |
 | [0001](0001-planning-process.md) | Planning process and documentation | Accepted | 2026-12-29 |
 | [0002](0002-ai-features-may-change-existing-features.md) | AI features may change existing features | Accepted | 2026-12-29 |
+| [0003](0003-first-feature-selection.md) | First feature selection | Accepted | 2026-12-29 |
 
 ## Template
 

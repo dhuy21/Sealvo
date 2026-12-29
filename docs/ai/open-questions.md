@@ -5,6 +5,7 @@ ADR when it is a decision).
 
 | # | Question | Step | Who answers |
 | --- | --- | --- | --- |
+| Q7 | All 18 languages are in scope. Which languages do the eval golden sets cover first? | B4 | owner |
 | Q5 | The EU AI Act transparency duties (Art. 50: tell users they talk to an AI, mark generated content) likely apply to chat and generated content. Treat them as a requirement? To verify against the official text in B5. | B4 | owner, then check |
 
 Answered:

@@ -6,8 +6,8 @@ first.
 
 ## Current step
 
-**B3: scoring and selection**. B0, B1 and B2 are done; the idea list is
-[brainstorm/2026-12-29-feature-ideas.md](brainstorm/2026-12-29-feature-ideas.md).
+**B4: feature specs**. B0 to B3 are done; the selected features and their waves are in
+[ADR 0003](decisions/0003-first-feature-selection.md).
 
 ## Process
 
@@ -19,8 +19,8 @@ roadmap. Each step is reviewed and approved before the next one starts.
 | B0 | Documentation and working rules | this folder, [ADR 0001](decisions/0001-planning-process.md) | done |
 | B1 | Context and goals: why AI, for whom, what success means | [context.md](context.md) | done |
 | B2 | Broad brainstorm along the learner journey, no technology yet | `brainstorm/` | done |
-| B3 | Score ideas (value, effort, risk) and pick the first set | `brainstorm/`, a decision | in progress |
-| B4 | Spec each picked feature: flows, acceptance criteria, out of scope | `features/` | — |
+| B3 | Score ideas (value, effort, risk) and pick the first set | `brainstorm/`, a decision | done |
+| B4 | Spec each picked feature: flows, acceptance criteria, out of scope | `features/` | in progress |
 | B5 | Technical decisions, one ADR each, research only when a decision needs it | `decisions/` | — |
 | B6 | Roadmap: build order, one pull request per item | `roadmap.md` | — |
 
