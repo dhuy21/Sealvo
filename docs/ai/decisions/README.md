@@ -1,0 +1,34 @@
+# Decisions
+
+One architecture decision record (ADR) per decision, numbered in order. An accepted ADR is not edited
+to change its meaning: a new ADR supersedes it, and both statuses are updated.
+
+| ADR | Title | Status | Date |
+| --- | --- | --- | --- |
+| [0001](0001-planning-process.md) | Planning process and documentation | Accepted | 2026-12-29 |
+
+## Template
+
+```markdown
+# NNNN. Title
+
+- Status: Proposed | Accepted | Superseded by NNNN
+- Date: YYYY-MM-DD
+
+## Context
+
+What forces the decision: the problem, the constraints, what we know.
+
+## Options considered
+
+- Option A: what it is, pros, cons.
+- Option B: …
+
+## Decision
+
+What we chose.
+
+## Consequences
+
+What becomes easier, what becomes harder, what we must do next.
+```
