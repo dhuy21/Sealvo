@@ -6,8 +6,8 @@ first.
 
 ## Current step
 
-**B6, wave 1: roadmap** ([roadmap.md](roadmap.md), draft). Wave 1 technical decisions are ADR
-0010 to 0019. The wave 1 specs are approved:
+**Wave 1 is planned; building starts with PR 1.0 (spike)** of the [roadmap](roadmap.md). Wave 1
+technical decisions are ADR 0010 to 0019. The wave 1 specs are approved:
 [S01](features/S01-explanation-language.md), [S02](features/S02-ai-suggestions.md),
 [I07](features/I07-better-examples.md), [I03](features/I03-autofill-word.md). One-pagers of every
 feature: [features/one-pagers.md](features/one-pagers.md).
@@ -28,7 +28,7 @@ roadmap. Each step is reviewed and approved before the next one starts.
 | B3 | Score ideas (value, effort, risk) and pick the first set | `brainstorm/`, a decision | done |
 | B4 | Spec each picked feature: flows, acceptance criteria, out of scope | `features/` | wave 1 done |
 | B5 | Technical decisions, one ADR each, research only when a decision needs it | `decisions/` | wave 1 done |
-| B6 | Roadmap: build order, one pull request per item | `roadmap.md` | wave 1 in progress |
+| B6 | Roadmap: build order, one pull request per item | `roadmap.md` | wave 1 done |
 
 ## Folder map
 
@@ -39,7 +39,7 @@ roadmap. Each step is reviewed and approved before the next one starts.
 | `features/` | [one-pagers.md](features/one-pagers.md) for every selected feature, then one detailed spec per feature, `Inn-name.md`, wave by wave; `Snn-name.md` for behaviour shared by several features |
 | [decisions/](decisions/README.md) | Architecture decision records (ADR), one per decision, with an index |
 | [open-questions.md](open-questions.md) | Questions not answered yet, and who must answer them |
-| `roadmap.md` | Build order with checkboxes (created at B6) |
+| [roadmap.md](roadmap.md) | Build order with checkboxes, one pull request per item |
 
 ## Working rules
 
