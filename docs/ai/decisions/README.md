@@ -14,6 +14,10 @@ to change its meaning: a new ADR supersedes it, and both statuses are updated.
 | [0007](0007-ai-content-is-a-suggestion-until-accepted.md) | AI content is a suggestion until the user accepts it | Accepted | 2026-12-29 |
 | [0008](0008-explanation-language-is-a-user-setting.md) | The explanation language is a user setting | Accepted | 2026-12-29 |
 | [0009](0009-ai-markers-per-field.md) | AI markers per field, suggestions only where they are reviewed | Accepted | 2026-12-29 |
+| [0010](0010-model-access-through-ai-sdk.md) | Model access through the Vercel AI SDK, behind a feature-level facade | Accepted | 2026-12-29 |
+| [0011](0011-models-chosen-by-eval.md) | Models are chosen per task by eval | Accepted | 2026-12-29 |
+| [0012](0012-structured-output-with-zod.md) | Structured output with zod, then domain checks | Accepted | 2026-12-29 |
+| [0013](0013-prompts-versioned-in-the-repository.md) | Prompts are versioned files in the repository | Accepted | 2026-12-29 |
 
 ## Template
 
