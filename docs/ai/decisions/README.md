@@ -20,6 +20,10 @@ to change its meaning: a new ADR supersedes it, and both statuses are updated.
 | [0013](0013-prompts-versioned-in-the-repository.md) | Prompts are versioned files in the repository | Accepted | 2026-12-29 |
 | [0014](0014-storage-of-origins-and-suggestions.md) | Storage of field origins and AI suggestions | Accepted | 2026-12-29 |
 | [0015](0015-where-wave-1-ai-runs.md) | Where wave 1 AI runs | Accepted | 2026-12-29 |
+| [0016](0016-tracing-with-langfuse-cloud-eu.md) | Tracing with Langfuse Cloud, EU region | Accepted | 2026-12-29 |
+| [0017](0017-eval-harness.md) | Eval harness: golden sets from open dictionaries, run through the real module | Accepted | 2026-12-29 |
+| [0018](0018-ai-quotas.md) | Per-user AI quotas by daily call counts | Accepted | 2026-12-29 |
+| [0019](0019-ai-act-article-50-check.md) | EU AI Act Article 50: what was checked for wave 1 | Accepted | 2026-12-29 |
 
 ## Template
 

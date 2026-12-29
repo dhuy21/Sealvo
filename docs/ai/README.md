@@ -6,7 +6,8 @@ first.
 
 ## Current step
 
-**B5, wave 1: technical decisions.** The wave 1 specs are approved:
+**B6, wave 1: roadmap** ([roadmap.md](roadmap.md), draft). Wave 1 technical decisions are ADR
+0010 to 0019. The wave 1 specs are approved:
 [S01](features/S01-explanation-language.md), [S02](features/S02-ai-suggestions.md),
 [I07](features/I07-better-examples.md), [I03](features/I03-autofill-word.md). One-pagers of every
 feature: [features/one-pagers.md](features/one-pagers.md).
@@ -26,8 +27,8 @@ roadmap. Each step is reviewed and approved before the next one starts.
 | B2 | Broad brainstorm along the learner journey, no technology yet | `brainstorm/` | done |
 | B3 | Score ideas (value, effort, risk) and pick the first set | `brainstorm/`, a decision | done |
 | B4 | Spec each picked feature: flows, acceptance criteria, out of scope | `features/` | wave 1 done |
-| B5 | Technical decisions, one ADR each, research only when a decision needs it | `decisions/` | wave 1 in progress |
-| B6 | Roadmap: build order, one pull request per item | `roadmap.md` | — |
+| B5 | Technical decisions, one ADR each, research only when a decision needs it | `decisions/` | wave 1 done |
+| B6 | Roadmap: build order, one pull request per item | `roadmap.md` | wave 1 in progress |
 
 ## Folder map
 

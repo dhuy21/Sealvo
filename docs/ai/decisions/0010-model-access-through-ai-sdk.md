@@ -31,5 +31,6 @@ module never imports the SDK.
 - AI SDK 7 is ESM-only and needs Node 22 or later: `apps/api` is already `"type": "module"` on Node 22.
 - A first spike checks the SDK inside the real NestJS build and Vitest (with the SDK's mock models)
   before the first feature PR.
-- Major upgrades of the SDK are planned work; they touch only the module.
+- Major upgrades of the SDK are planned work; they touch only the module. (Checked on 2026-12-29:
+  since 7.1, Vercel announces monthly minor releases and one major release per year.)
 - A second provider later is a config and adapter change inside the module.
